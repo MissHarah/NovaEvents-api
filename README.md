@@ -4,6 +4,8 @@ Off-chain API for NovaEvents — handles indexing, notifications, and media for 
 
 The smart contract is the source of truth for all on-chain state. This API layers on top of it to provide faster queries, event-driven notifications, and services that can't run on-chain.
 
+Please read [CONTRIBUTING.md](./CONTRIBUTING.md) before opening a pull request.
+
 ## Getting started
 
 ### Prerequisites
@@ -67,7 +69,7 @@ All write operations (buy ticket, sponsor, create event) happen directly on-chai
 - Email / push notifications for ticket purchases and event updates
 - Image upload endpoint for event media (S3 or similar)
 
-See the [Issues](https://github.com/OlaGreat/NovaEvents-api/issues) tab for scoped tasks.
+See the [Issues](https://github.com/OlaGreat/NovaEvents-api/issues) tab for scoped tasks. Read [CONTRIBUTING.md](./CONTRIBUTING.md) for setup instructions and PR requirements.
 
 ## Related repos
 
